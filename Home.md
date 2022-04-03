@@ -1,0 +1,2 @@
+Welcome to the Forum-agd-5 wiki!
+Ler dois valores inteiros. Se os valores forem iguais, deverá calcular a soma desses valores, caso contrário multiplique os dois valores. Ao final de qualquer um dos cálculos, deve-se exibir os valores digitados e o resultado na tela. Utilize o comando JOptionPane para solicitação e exibição de informações ao usuário, OK?
